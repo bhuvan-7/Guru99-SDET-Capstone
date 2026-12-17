@@ -1,0 +1,19 @@
+# Local environment and secrets
+.env
+.venv/
+venv/
+test_data/credentials.xlsx
+
+# Python and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
